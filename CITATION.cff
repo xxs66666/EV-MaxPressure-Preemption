@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the associated manuscript (IJIT-D-26-01237)."
+title: "Rolling Max-Pressure Emergency Vehicle Priority Control with Two-Stage Pre-Coordination"
+authors:
+  - family-names: Liu
+    given-names: Yang
+  - family-names: Zhang
+    given-names: Luofan
+  - family-names: Su
+    given-names: Lin
+  - family-names: Fei
+    given-names: Yi
+year: 2026
+license: MIT

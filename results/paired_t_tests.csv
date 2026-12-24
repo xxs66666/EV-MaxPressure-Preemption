@@ -1,0 +1,190 @@
+Demand,Metric,Comparison (A - B),A_mean,B_mean,Mean_diff,CI95_halfwidth,t,p_two_sided,Cohens_dz,Significant_0.05
+High-H,EV travel time (s),Proposed - Base-MP,140.543,205.693,-65.150,10.850,-12.5672,1.18302e-10,-2.8101,yes
+High-H,EV travel time (s),Proposed - No-DynGreen,140.543,147.143,-6.600,4.713,-2.9310,0.00857335,-0.6554,yes
+High-H,EV travel time (s),Proposed - No-Pre,140.543,145.643,-5.100,1.902,-5.6122,2.06405e-05,-1.2549,yes
+High-H,EV travel time (s),Proposed - Over-Early-Pre,140.543,149.793,-9.250,6.746,-2.8698,0.00980663,-0.6417,yes
+High-H,EV travel time (s),Proposed - RB-EVP (30s),140.543,145.643,-5.100,1.902,-5.6122,2.06405e-05,-1.2549,yes
+High-H,EV travel time (s),Proposed - RB-EVP (60s),140.543,145.643,-5.100,1.902,-5.6122,2.06405e-05,-1.2549,yes
+High-H,EV travel time (s),Proposed - Single-Level,140.543,140.543,0.000,0.000,0.0000,1,0.0000,no
+High-H,EV travel time (s),Proposed - Std-Preempt,140.543,150.293,-9.750,2.936,-6.9505,1.26609e-06,-1.5542,yes
+High-H,EV travel time (s),Proposed - Weak-Pre,140.543,141.643,-1.100,0.935,-2.4629,0.0235037,-0.5507,yes
+High-H,EV waiting time (s),Proposed - Base-MP,0.000,65.150,-65.150,10.850,-12.5672,1.18302e-10,-2.8101,yes
+High-H,EV waiting time (s),Proposed - No-DynGreen,0.000,6.600,-6.600,4.713,-2.9310,0.00857335,-0.6554,yes
+High-H,EV waiting time (s),Proposed - No-Pre,0.000,5.100,-5.100,1.902,-5.6122,2.06405e-05,-1.2549,yes
+High-H,EV waiting time (s),Proposed - Over-Early-Pre,0.000,9.250,-9.250,6.746,-2.8698,0.00980663,-0.6417,yes
+High-H,EV waiting time (s),Proposed - RB-EVP (30s),0.000,5.100,-5.100,1.902,-5.6122,2.06405e-05,-1.2549,yes
+High-H,EV waiting time (s),Proposed - RB-EVP (60s),0.000,5.100,-5.100,1.902,-5.6122,2.06405e-05,-1.2549,yes
+High-H,EV waiting time (s),Proposed - Single-Level,0.000,0.000,0.000,0.000,0.0000,1,0.0000,no
+High-H,EV waiting time (s),Proposed - Std-Preempt,0.000,9.750,-9.750,2.936,-6.9505,1.26609e-06,-1.5542,yes
+High-H,EV waiting time (s),Proposed - Weak-Pre,0.000,1.100,-1.100,0.935,-2.4629,0.0235037,-0.5507,yes
+High-H,EV number of stops,Proposed - Base-MP,0.000,3.450,-3.450,0.321,-22.4802,3.76521e-15,-5.0267,yes
+High-H,EV number of stops,Proposed - No-DynGreen,0.000,0.500,-0.500,0.356,-2.9388,0.00842804,-0.6571,yes
+High-H,EV number of stops,Proposed - No-Pre,0.000,1.450,-1.450,0.491,-6.1754,6.19939e-06,-1.3809,yes
+High-H,EV number of stops,Proposed - Over-Early-Pre,0.000,0.750,-0.750,0.545,-2.8811,0.00956674,-0.6442,yes
+High-H,EV number of stops,Proposed - RB-EVP (30s),0.000,1.450,-1.450,0.491,-6.1754,6.19939e-06,-1.3809,yes
+High-H,EV number of stops,Proposed - RB-EVP (60s),0.000,1.450,-1.450,0.491,-6.1754,6.19939e-06,-1.3809,yes
+High-H,EV number of stops,Proposed - Single-Level,0.000,0.000,0.000,0.000,0.0000,1,0.0000,no
+High-H,EV number of stops,Proposed - Std-Preempt,0.000,2.150,-2.150,0.487,-9.2454,1.83405e-08,-2.0673,yes
+High-H,EV number of stops,Proposed - Weak-Pre,0.000,0.300,-0.300,0.220,-2.8536,0.0101626,-0.6381,yes
+High-H,Average vehicle delay (s/veh),Proposed - Base-MP,381.470,382.633,-1.163,0.358,-6.8050,1.69562e-06,-1.5216,yes
+High-H,Average vehicle delay (s/veh),Proposed - No-DynGreen,381.470,381.530,-0.060,0.250,-0.5047,0.619544,-0.1129,no
+High-H,Average vehicle delay (s/veh),Proposed - No-Pre,381.470,382.470,-1.001,0.277,-7.5693,3.77485e-07,-1.6925,yes
+High-H,Average vehicle delay (s/veh),Proposed - Over-Early-Pre,381.470,378.885,2.584,0.439,12.3193,1.6606e-10,2.7547,yes
+High-H,Average vehicle delay (s/veh),Proposed - RB-EVP (30s),381.470,382.470,-1.001,0.277,-7.5693,3.77485e-07,-1.6925,yes
+High-H,Average vehicle delay (s/veh),Proposed - RB-EVP (60s),381.470,382.470,-1.001,0.277,-7.5693,3.77485e-07,-1.6925,yes
+High-H,Average vehicle delay (s/veh),Proposed - Single-Level,381.470,381.470,0.000,0.000,0.0000,1,0.0000,no
+High-H,Average vehicle delay (s/veh),Proposed - Std-Preempt,381.470,382.497,-1.027,0.306,-7.0188,1.10495e-06,-1.5695,yes
+High-H,Average vehicle delay (s/veh),Proposed - Weak-Pre,381.470,381.662,-0.192,0.171,-2.3508,0.0296807,-0.5257,yes
+High-H,Maximum queue (veh),Proposed - Base-MP,451.950,453.355,-1.405,2.492,-1.1799,0.252595,-0.2638,no
+High-H,Maximum queue (veh),Proposed - No-DynGreen,451.950,452.620,-0.670,0.893,-1.5699,0.132953,-0.3510,no
+High-H,Maximum queue (veh),Proposed - No-Pre,451.950,453.748,-1.797,2.388,-1.5757,0.131606,-0.3523,no
+High-H,Maximum queue (veh),Proposed - Over-Early-Pre,451.950,450.377,1.573,2.167,1.5186,0.145325,0.3396,no
+High-H,Maximum queue (veh),Proposed - RB-EVP (30s),451.950,453.748,-1.797,2.388,-1.5757,0.131606,-0.3523,no
+High-H,Maximum queue (veh),Proposed - RB-EVP (60s),451.950,453.748,-1.797,2.388,-1.5757,0.131606,-0.3523,no
+High-H,Maximum queue (veh),Proposed - Single-Level,451.950,451.950,0.000,0.000,0.0000,1,0.0000,no
+High-H,Maximum queue (veh),Proposed - Std-Preempt,451.950,453.875,-1.925,2.460,-1.6377,0.117945,-0.3662,no
+High-H,Maximum queue (veh),Proposed - Weak-Pre,451.950,453.172,-1.222,1.802,-1.4198,0.171878,-0.3175,no
+High-H,Post-EV 300 s added delay per vehicle (s/veh),Proposed - Base-MP,3.398,0.000,3.398,1.111,6.4041,3.84758e-06,1.4320,yes
+High-H,Post-EV 300 s added delay per vehicle (s/veh),Proposed - No-DynGreen,3.398,3.441,-0.043,0.436,-0.2066,0.838545,-0.0462,no
+High-H,Post-EV 300 s added delay per vehicle (s/veh),Proposed - No-Pre,3.398,1.180,2.218,1.257,3.6938,0.00154147,0.8260,yes
+High-H,Post-EV 300 s added delay per vehicle (s/veh),Proposed - Over-Early-Pre,3.398,8.916,-5.518,1.459,-7.9159,1.96025e-07,-1.7700,yes
+High-H,Post-EV 300 s added delay per vehicle (s/veh),Proposed - RB-EVP (30s),3.398,1.180,2.218,1.257,3.6938,0.00154147,0.8260,yes
+High-H,Post-EV 300 s added delay per vehicle (s/veh),Proposed - RB-EVP (60s),3.398,1.180,2.218,1.257,3.6938,0.00154147,0.8260,yes
+High-H,Post-EV 300 s added delay per vehicle (s/veh),Proposed - Single-Level,3.398,3.398,0.000,0.000,0.0000,1,0.0000,no
+High-H,Post-EV 300 s added delay per vehicle (s/veh),Proposed - Std-Preempt,3.398,0.654,2.744,1.050,5.4694,2.81725e-05,1.2230,yes
+High-H,Post-EV 300 s added delay per vehicle (s/veh),Proposed - Weak-Pre,3.398,2.615,0.784,0.984,1.6666,0.111991,0.3727,no
+High-H,Post-EV 600 s added delay per vehicle (s/veh),Proposed - Base-MP,0.616,0.000,0.616,0.850,1.5162,0.14593,0.3390,no
+High-H,Post-EV 600 s added delay per vehicle (s/veh),Proposed - No-DynGreen,0.616,1.035,-0.419,0.512,-1.7137,0.102851,-0.3832,no
+High-H,Post-EV 600 s added delay per vehicle (s/veh),Proposed - No-Pre,0.616,0.506,0.109,0.853,0.2679,0.791639,0.0599,no
+High-H,Post-EV 600 s added delay per vehicle (s/veh),Proposed - Over-Early-Pre,0.616,2.045,-1.430,1.197,-2.4994,0.0217687,-0.5589,yes
+High-H,Post-EV 600 s added delay per vehicle (s/veh),Proposed - RB-EVP (30s),0.616,0.506,0.109,0.853,0.2679,0.791639,0.0599,no
+High-H,Post-EV 600 s added delay per vehicle (s/veh),Proposed - RB-EVP (60s),0.616,0.506,0.109,0.853,0.2679,0.791639,0.0599,no
+High-H,Post-EV 600 s added delay per vehicle (s/veh),Proposed - Single-Level,0.616,0.616,0.000,0.000,0.0000,1,0.0000,no
+High-H,Post-EV 600 s added delay per vehicle (s/veh),Proposed - Std-Preempt,0.616,0.343,0.272,0.827,0.6890,0.499174,0.1541,no
+High-H,Post-EV 600 s added delay per vehicle (s/veh),Proposed - Weak-Pre,0.616,0.366,0.249,0.686,0.7606,0.456221,0.1701,no
+Low-L,EV travel time (s),Proposed - Base-MP,141.093,181.243,-40.150,8.498,-9.8885,6.3025e-09,-2.2111,yes
+Low-L,EV travel time (s),Proposed - No-DynGreen,141.093,149.343,-8.250,4.635,-3.7252,0.00143482,-0.8330,yes
+Low-L,EV travel time (s),Proposed - No-Pre,141.093,145.243,-4.150,1.792,-4.8472,0.000111945,-1.0839,yes
+Low-L,EV travel time (s),Proposed - Over-Early-Pre,141.093,146.993,-5.900,4.387,-2.8146,0.0110666,-0.6294,yes
+Low-L,EV travel time (s),Proposed - RB-EVP (30s),141.093,145.243,-4.150,1.792,-4.8472,0.000111945,-1.0839,yes
+Low-L,EV travel time (s),Proposed - RB-EVP (60s),141.093,145.243,-4.150,1.792,-4.8472,0.000111945,-1.0839,yes
+Low-L,EV travel time (s),Proposed - Single-Level,141.093,140.543,0.550,0.557,2.0653,0.0528148,0.4618,no
+Low-L,EV travel time (s),Proposed - Std-Preempt,141.093,149.693,-8.600,2.139,-8.4160,7.83027e-08,-1.8819,yes
+Low-L,EV travel time (s),Proposed - Weak-Pre,141.093,143.343,-2.250,1.278,-3.6839,0.0015764,-0.8238,yes
+Low-L,EV waiting time (s),Proposed - Base-MP,0.550,40.700,-40.150,8.498,-9.8885,6.3025e-09,-2.2111,yes
+Low-L,EV waiting time (s),Proposed - No-DynGreen,0.550,8.800,-8.250,4.635,-3.7252,0.00143482,-0.8330,yes
+Low-L,EV waiting time (s),Proposed - No-Pre,0.550,4.700,-4.150,1.792,-4.8472,0.000111945,-1.0839,yes
+Low-L,EV waiting time (s),Proposed - Over-Early-Pre,0.550,6.450,-5.900,4.387,-2.8146,0.0110666,-0.6294,yes
+Low-L,EV waiting time (s),Proposed - RB-EVP (30s),0.550,4.700,-4.150,1.792,-4.8472,0.000111945,-1.0839,yes
+Low-L,EV waiting time (s),Proposed - RB-EVP (60s),0.550,4.700,-4.150,1.792,-4.8472,0.000111945,-1.0839,yes
+Low-L,EV waiting time (s),Proposed - Single-Level,0.550,0.000,0.550,0.557,2.0653,0.0528148,0.4618,no
+Low-L,EV waiting time (s),Proposed - Std-Preempt,0.550,9.150,-8.600,2.139,-8.4160,7.83027e-08,-1.8819,yes
+Low-L,EV waiting time (s),Proposed - Weak-Pre,0.550,2.800,-2.250,1.278,-3.6839,0.0015764,-0.8238,yes
+Low-L,EV number of stops,Proposed - Base-MP,0.200,3.200,-3.000,0.402,-15.6296,2.66453e-12,-3.4949,yes
+Low-L,EV number of stops,Proposed - No-DynGreen,0.200,0.900,-0.700,0.405,-3.6211,0.0018188,-0.8097,yes
+Low-L,EV number of stops,Proposed - No-Pre,0.200,1.100,-0.900,0.369,-5.1073,6.25918e-05,-1.1420,yes
+Low-L,EV number of stops,Proposed - Over-Early-Pre,0.200,0.950,-0.750,0.605,-2.5947,0.0177865,-0.5802,yes
+Low-L,EV number of stops,Proposed - RB-EVP (30s),0.200,1.100,-0.900,0.369,-5.1073,6.25918e-05,-1.1420,yes
+Low-L,EV number of stops,Proposed - RB-EVP (60s),0.200,1.100,-0.900,0.369,-5.1073,6.25918e-05,-1.1420,yes
+Low-L,EV number of stops,Proposed - Single-Level,0.200,0.000,0.200,0.192,2.1794,0.0420863,0.4873,yes
+Low-L,EV number of stops,Proposed - Std-Preempt,0.200,1.650,-1.450,0.355,-8.5419,6.24708e-08,-1.9100,yes
+Low-L,EV number of stops,Proposed - Weak-Pre,0.200,1.050,-0.850,0.410,-4.3439,0.000349621,-0.9713,yes
+Low-L,Average vehicle delay (s/veh),Proposed - Base-MP,91.176,91.500,-0.324,0.284,-2.3886,0.0274479,-0.5341,yes
+Low-L,Average vehicle delay (s/veh),Proposed - No-DynGreen,91.176,91.140,0.036,0.197,0.3805,0.707788,0.0851,no
+Low-L,Average vehicle delay (s/veh),Proposed - No-Pre,91.176,91.506,-0.330,0.279,-2.4825,0.022558,-0.5551,yes
+Low-L,Average vehicle delay (s/veh),Proposed - Over-Early-Pre,91.176,90.436,0.740,0.485,3.1931,0.00478738,0.7140,yes
+Low-L,Average vehicle delay (s/veh),Proposed - RB-EVP (30s),91.176,91.506,-0.330,0.279,-2.4825,0.022558,-0.5551,yes
+Low-L,Average vehicle delay (s/veh),Proposed - RB-EVP (60s),91.176,91.506,-0.330,0.279,-2.4825,0.022558,-0.5551,yes
+Low-L,Average vehicle delay (s/veh),Proposed - Single-Level,91.176,91.201,-0.025,0.175,-0.2956,0.770717,-0.0661,no
+Low-L,Average vehicle delay (s/veh),Proposed - Std-Preempt,91.176,91.463,-0.287,0.236,-2.5475,0.0196625,-0.5696,yes
+Low-L,Average vehicle delay (s/veh),Proposed - Weak-Pre,91.176,91.464,-0.288,0.255,-2.3647,0.0288392,-0.5288,yes
+Low-L,Maximum queue (veh),Proposed - Base-MP,113.203,115.075,-1.872,1.628,-2.4066,0.0264383,-0.5381,yes
+Low-L,Maximum queue (veh),Proposed - No-DynGreen,113.203,113.433,-0.230,1.081,-0.4453,0.66116,-0.0996,no
+Low-L,Maximum queue (veh),Proposed - No-Pre,113.203,115.510,-2.307,1.543,-3.1288,0.00552828,-0.6996,yes
+Low-L,Maximum queue (veh),Proposed - Over-Early-Pre,113.203,113.843,-0.641,1.631,-0.8218,0.421364,-0.1838,no
+Low-L,Maximum queue (veh),Proposed - RB-EVP (30s),113.203,115.510,-2.307,1.543,-3.1288,0.00552828,-0.6996,yes
+Low-L,Maximum queue (veh),Proposed - RB-EVP (60s),113.203,115.510,-2.307,1.543,-3.1288,0.00552828,-0.6996,yes
+Low-L,Maximum queue (veh),Proposed - Single-Level,113.203,113.521,-0.318,0.806,-0.8258,0.419145,-0.1847,no
+Low-L,Maximum queue (veh),Proposed - Std-Preempt,113.203,115.373,-2.170,1.148,-3.9552,0.00084885,-0.8844,yes
+Low-L,Maximum queue (veh),Proposed - Weak-Pre,113.203,114.240,-1.037,1.302,-1.6681,0.111687,-0.3730,no
+Low-L,Post-EV 300 s added delay per vehicle (s/veh),Proposed - Base-MP,0.121,0.000,0.121,0.575,0.4408,0.664326,0.0986,no
+Low-L,Post-EV 300 s added delay per vehicle (s/veh),Proposed - No-DynGreen,0.121,-0.054,0.175,0.447,0.8213,0.421638,0.1837,no
+Low-L,Post-EV 300 s added delay per vehicle (s/veh),Proposed - No-Pre,0.121,0.077,0.044,0.855,0.1074,0.915627,0.0240,no
+Low-L,Post-EV 300 s added delay per vehicle (s/veh),Proposed - Over-Early-Pre,0.121,0.351,-0.230,1.033,-0.4652,0.647082,-0.1040,no
+Low-L,Post-EV 300 s added delay per vehicle (s/veh),Proposed - RB-EVP (30s),0.121,0.077,0.044,0.855,0.1074,0.915627,0.0240,no
+Low-L,Post-EV 300 s added delay per vehicle (s/veh),Proposed - RB-EVP (60s),0.121,0.077,0.044,0.855,0.1074,0.915627,0.0240,no
+Low-L,Post-EV 300 s added delay per vehicle (s/veh),Proposed - Single-Level,0.121,0.309,-0.188,0.298,-1.3196,0.20264,-0.2951,no
+Low-L,Post-EV 300 s added delay per vehicle (s/veh),Proposed - Std-Preempt,0.121,0.022,0.099,0.810,0.2557,0.800941,0.0572,no
+Low-L,Post-EV 300 s added delay per vehicle (s/veh),Proposed - Weak-Pre,0.121,0.193,-0.071,0.685,-0.2185,0.829378,-0.0489,no
+Low-L,Post-EV 600 s added delay per vehicle (s/veh),Proposed - Base-MP,-0.215,0.000,-0.215,0.573,-0.7871,0.440927,-0.1760,no
+Low-L,Post-EV 600 s added delay per vehicle (s/veh),Proposed - No-DynGreen,-0.215,-0.492,0.277,0.516,1.1237,0.275129,0.2513,no
+Low-L,Post-EV 600 s added delay per vehicle (s/veh),Proposed - No-Pre,-0.215,0.028,-0.244,0.632,-0.8073,0.429496,-0.1805,no
+Low-L,Post-EV 600 s added delay per vehicle (s/veh),Proposed - Over-Early-Pre,-0.215,-1.287,1.072,0.980,2.2878,0.0337882,0.5116,yes
+Low-L,Post-EV 600 s added delay per vehicle (s/veh),Proposed - RB-EVP (30s),-0.215,0.028,-0.244,0.632,-0.8073,0.429496,-0.1805,no
+Low-L,Post-EV 600 s added delay per vehicle (s/veh),Proposed - RB-EVP (60s),-0.215,0.028,-0.244,0.632,-0.8073,0.429496,-0.1805,no
+Low-L,Post-EV 600 s added delay per vehicle (s/veh),Proposed - Single-Level,-0.215,-0.241,0.026,0.270,0.1985,0.844787,0.0444,no
+Low-L,Post-EV 600 s added delay per vehicle (s/veh),Proposed - Std-Preempt,-0.215,-0.075,-0.140,0.587,-0.5000,0.622834,-0.1118,no
+Low-L,Post-EV 600 s added delay per vehicle (s/veh),Proposed - Weak-Pre,-0.215,0.091,-0.307,0.538,-1.1937,0.247273,-0.2669,no
+Medium-M,EV travel time (s),Proposed - Base-MP,140.693,193.593,-52.900,10.733,-10.3163,3.17941e-09,-2.3068,yes
+Medium-M,EV travel time (s),Proposed - No-DynGreen,140.693,147.093,-6.400,3.721,-3.6003,0.00190723,-0.8050,yes
+Medium-M,EV travel time (s),Proposed - No-Pre,140.693,143.443,-2.750,1.815,-3.1713,0.0050277,-0.7091,yes
+Medium-M,EV travel time (s),Proposed - Over-Early-Pre,140.693,151.993,-11.300,5.221,-4.5303,0.000228892,-1.0130,yes
+Medium-M,EV travel time (s),Proposed - RB-EVP (30s),140.693,144.143,-3.450,2.134,-3.3841,0.00311463,-0.7567,yes
+Medium-M,EV travel time (s),Proposed - RB-EVP (60s),140.693,143.443,-2.750,1.815,-3.1713,0.0050277,-0.7091,yes
+Medium-M,EV travel time (s),Proposed - Single-Level,140.693,140.543,0.150,0.314,1.0000,0.329877,0.2236,no
+Medium-M,EV travel time (s),Proposed - Std-Preempt,140.693,148.793,-8.100,2.948,-5.7511,1.52893e-05,-1.2860,yes
+Medium-M,EV travel time (s),Proposed - Weak-Pre,140.693,142.393,-1.700,1.042,-3.4144,0.00290812,-0.7635,yes
+Medium-M,EV waiting time (s),Proposed - Base-MP,0.150,53.050,-52.900,10.733,-10.3163,3.17941e-09,-2.3068,yes
+Medium-M,EV waiting time (s),Proposed - No-DynGreen,0.150,6.550,-6.400,3.721,-3.6003,0.00190723,-0.8050,yes
+Medium-M,EV waiting time (s),Proposed - No-Pre,0.150,2.900,-2.750,1.815,-3.1713,0.0050277,-0.7091,yes
+Medium-M,EV waiting time (s),Proposed - Over-Early-Pre,0.150,11.450,-11.300,5.221,-4.5303,0.000228892,-1.0130,yes
+Medium-M,EV waiting time (s),Proposed - RB-EVP (30s),0.150,3.600,-3.450,2.134,-3.3841,0.00311463,-0.7567,yes
+Medium-M,EV waiting time (s),Proposed - RB-EVP (60s),0.150,2.900,-2.750,1.815,-3.1713,0.0050277,-0.7091,yes
+Medium-M,EV waiting time (s),Proposed - Single-Level,0.150,0.000,0.150,0.314,1.0000,0.329877,0.2236,no
+Medium-M,EV waiting time (s),Proposed - Std-Preempt,0.150,8.250,-8.100,2.948,-5.7511,1.52893e-05,-1.2860,yes
+Medium-M,EV waiting time (s),Proposed - Weak-Pre,0.150,1.850,-1.700,1.042,-3.4144,0.00290812,-0.7635,yes
+Medium-M,EV number of stops,Proposed - Base-MP,0.050,3.450,-3.400,0.353,-20.1678,2.7358e-14,-4.5097,yes
+Medium-M,EV number of stops,Proposed - No-DynGreen,0.050,0.600,-0.550,0.321,-3.5838,0.00198012,-0.8014,yes
+Medium-M,EV number of stops,Proposed - No-Pre,0.050,0.800,-0.750,0.477,-3.2898,0.00385285,-0.7356,yes
+Medium-M,EV number of stops,Proposed - Over-Early-Pre,0.050,1.250,-1.200,0.600,-4.1879,0.000498907,-0.9364,yes
+Medium-M,EV number of stops,Proposed - RB-EVP (30s),0.050,0.850,-0.800,0.470,-3.5590,0.00209482,-0.7958,yes
+Medium-M,EV number of stops,Proposed - RB-EVP (60s),0.050,0.800,-0.750,0.477,-3.2898,0.00385285,-0.7356,yes
+Medium-M,EV number of stops,Proposed - Single-Level,0.050,0.000,0.050,0.105,1.0000,0.329877,0.2236,no
+Medium-M,EV number of stops,Proposed - Std-Preempt,0.050,1.650,-1.600,0.513,-6.5320,2.95601e-06,-1.4606,yes
+Medium-M,EV number of stops,Proposed - Weak-Pre,0.050,0.500,-0.450,0.239,-3.9428,0.000873194,-0.8816,yes
+Medium-M,Average vehicle delay (s/veh),Proposed - Base-MP,272.702,273.697,-0.995,0.419,-4.9747,8.41143e-05,-1.1124,yes
+Medium-M,Average vehicle delay (s/veh),Proposed - No-DynGreen,272.702,272.902,-0.200,0.176,-2.3797,0.0279604,-0.5321,yes
+Medium-M,Average vehicle delay (s/veh),Proposed - No-Pre,272.702,273.443,-0.741,0.352,-4.4114,0.000299818,-0.9864,yes
+Medium-M,Average vehicle delay (s/veh),Proposed - Over-Early-Pre,272.702,270.637,2.065,0.323,13.3616,4.13258e-11,2.9877,yes
+Medium-M,Average vehicle delay (s/veh),Proposed - RB-EVP (30s),272.702,273.449,-0.747,0.355,-4.4119,0.000299518,-0.9865,yes
+Medium-M,Average vehicle delay (s/veh),Proposed - RB-EVP (60s),272.702,273.443,-0.741,0.352,-4.4114,0.000299818,-0.9864,yes
+Medium-M,Average vehicle delay (s/veh),Proposed - Single-Level,272.702,272.660,0.042,0.088,1.0000,0.329877,0.2236,no
+Medium-M,Average vehicle delay (s/veh),Proposed - Std-Preempt,272.702,273.452,-0.750,0.391,-4.0205,0.000731151,-0.8990,yes
+Medium-M,Average vehicle delay (s/veh),Proposed - Weak-Pre,272.702,273.118,-0.416,0.266,-3.2735,0.00399723,-0.7320,yes
+Medium-M,Maximum queue (veh),Proposed - Base-MP,300.856,301.683,-0.827,2.208,-0.7844,0.442503,-0.1754,no
+Medium-M,Maximum queue (veh),Proposed - No-DynGreen,300.856,300.938,-0.082,0.630,-0.2741,0.786955,-0.0613,no
+Medium-M,Maximum queue (veh),Proposed - No-Pre,300.856,299.618,1.237,1.471,1.7611,0.0943137,0.3938,no
+Medium-M,Maximum queue (veh),Proposed - Over-Early-Pre,300.856,300.500,0.355,2.051,0.3623,0.721095,0.0810,no
+Medium-M,Maximum queue (veh),Proposed - RB-EVP (30s),300.856,299.618,1.237,1.471,1.7611,0.0943137,0.3938,no
+Medium-M,Maximum queue (veh),Proposed - RB-EVP (60s),300.856,299.618,1.237,1.471,1.7611,0.0943137,0.3938,no
+Medium-M,Maximum queue (veh),Proposed - Single-Level,300.856,300.578,0.278,0.581,1.0000,0.329877,0.2236,no
+Medium-M,Maximum queue (veh),Proposed - Std-Preempt,300.856,300.688,0.168,1.511,0.2320,0.818991,0.0519,no
+Medium-M,Maximum queue (veh),Proposed - Weak-Pre,300.856,300.120,0.735,1.497,1.0276,0.317036,0.2298,no
+Medium-M,Post-EV 300 s added delay per vehicle (s/veh),Proposed - Base-MP,2.194,0.000,2.194,1.150,3.9935,0.000777705,0.8930,yes
+Medium-M,Post-EV 300 s added delay per vehicle (s/veh),Proposed - No-DynGreen,2.194,1.871,0.324,0.630,1.0752,0.29577,0.2404,no
+Medium-M,Post-EV 300 s added delay per vehicle (s/veh),Proposed - No-Pre,2.194,0.777,1.417,1.196,2.4800,0.0226769,0.5545,yes
+Medium-M,Post-EV 300 s added delay per vehicle (s/veh),Proposed - Over-Early-Pre,2.194,6.102,-3.908,1.564,-5.2276,4.79388e-05,-1.1689,yes
+Medium-M,Post-EV 300 s added delay per vehicle (s/veh),Proposed - RB-EVP (30s),2.194,0.773,1.422,1.200,2.4802,0.0226648,0.5546,yes
+Medium-M,Post-EV 300 s added delay per vehicle (s/veh),Proposed - RB-EVP (60s),2.194,0.777,1.417,1.196,2.4800,0.0226769,0.5545,yes
+Medium-M,Post-EV 300 s added delay per vehicle (s/veh),Proposed - Single-Level,2.194,1.984,0.211,0.441,1.0000,0.329877,0.2236,no
+Medium-M,Post-EV 300 s added delay per vehicle (s/veh),Proposed - Std-Preempt,2.194,0.689,1.505,1.221,2.5813,0.0183005,0.5772,yes
+Medium-M,Post-EV 300 s added delay per vehicle (s/veh),Proposed - Weak-Pre,2.194,2.008,0.186,0.990,0.3930,0.698722,0.0879,no
+Medium-M,Post-EV 600 s added delay per vehicle (s/veh),Proposed - Base-MP,0.242,0.000,0.242,0.936,0.5415,0.594441,0.1211,no
+Medium-M,Post-EV 600 s added delay per vehicle (s/veh),Proposed - No-DynGreen,0.242,0.440,-0.198,0.642,-0.6462,0.525896,-0.1445,no
+Medium-M,Post-EV 600 s added delay per vehicle (s/veh),Proposed - No-Pre,0.242,0.390,-0.148,0.918,-0.3364,0.740245,-0.0752,no
+Medium-M,Post-EV 600 s added delay per vehicle (s/veh),Proposed - Over-Early-Pre,0.242,0.412,-0.170,0.984,-0.3624,0.72106,-0.0810,no
+Medium-M,Post-EV 600 s added delay per vehicle (s/veh),Proposed - RB-EVP (30s),0.242,0.412,-0.170,0.907,-0.3919,0.699475,-0.0876,no
+Medium-M,Post-EV 600 s added delay per vehicle (s/veh),Proposed - RB-EVP (60s),0.242,0.390,-0.148,0.918,-0.3364,0.740245,-0.0752,no
+Medium-M,Post-EV 600 s added delay per vehicle (s/veh),Proposed - Single-Level,0.242,0.130,0.112,0.234,1.0000,0.329877,0.2236,no
+Medium-M,Post-EV 600 s added delay per vehicle (s/veh),Proposed - Std-Preempt,0.242,0.712,-0.470,1.020,-0.9640,0.347169,-0.2156,no
+Medium-M,Post-EV 600 s added delay per vehicle (s/veh),Proposed - Weak-Pre,0.242,0.545,-0.303,0.524,-1.2094,0.241327,-0.2704,no
